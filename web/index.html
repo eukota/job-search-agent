@@ -48,6 +48,7 @@
           <option value="pay">Sort: highest pay</option>
         </select>
         <label class="check"><input id="hideops" type="checkbox" checked> Hide on-call flavored</label>
+        <label class="check"><input id="hiderisk" type="checkbox"> Hide high layoff risk</label>
       </div>
       <p class="note" id="matches-count"></p>
       <ul id="matches" class="list"></ul>
@@ -59,6 +60,13 @@
           <option value="">All tiers</option>
           <option value="A">Tier A: top pay + remote in lane</option>
           <option value="B">Tier B: strong on one</option>
+        </select>
+        <select id="risk" aria-label="Layoff risk">
+          <option value="">Any layoff risk</option>
+          <option value="low">Low</option>
+          <option value="medium">Some history</option>
+          <option value="high">High</option>
+          <option value="unknown">Unknown</option>
         </select>
       </div>
       <div id="companies" class="grid"></div>

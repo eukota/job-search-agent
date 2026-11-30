@@ -185,9 +185,14 @@ def score_job(job: dict, company: dict = None) -> dict:
     ops_hits = _hits(text, OPS_TEXT)
     ops_pts = 0  # on-call text is flagged for visibility but is not a dealbreaker
 
+    # companies with a history of large layoffs stay on the board but rank lower
+    layoff = company.get("layoff_risk", "unknown")
+    layoff_pts = {"high": -12, "medium": -4}.get(layoff, 0)
+
     scored = dict(job)
     scored["lanes"] = lanes
-    scored["fit_score"] = max(0, min(100, level_pts + lane_pts + pay_pts + tier_pts + ops_pts))
+    scored["layoff_risk"] = layoff
+    scored["fit_score"] = max(0, min(100, level_pts + lane_pts + pay_pts + tier_pts + ops_pts + layoff_pts))
     scored["ops_flag"] = bool(ops_hits)
     scored["ops_terms"] = ops_hits[:3]
     if comp:
