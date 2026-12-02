@@ -37,11 +37,22 @@
             ${p.found_date ? `<span>found ${esc(p.found_date)}</span>` : ''}
           </div>
           ${p.why ? `<p class="why">${esc(p.why)}</p>` : ''}
-          <div class="tags">${opsTag(p.ops_flag, p.ops_note)}${!p.ops_flag && p.ops_note ? `<span class="tag">${esc(p.ops_note)}</span>` : ''}</div>
+          <div class="tags">${riskTag(...riskFor(p.company))}${opsTag(p.ops_flag, p.ops_note)}${!p.ops_flag && p.ops_note ? `<span class="tag">${esc(p.ops_note)}</span>` : ''}</div>
         </li>`).join('');
     $('company-notes').innerHTML = company_notes.length
       ? `<h2>New on the company radar</h2><ul class="list">${company_notes.map((n) => `<li class="item"><b>${esc(n.name)}</b> — ${esc(n.note)}</li>`).join('')}</ul>`
       : '';
+  }
+
+  const RISK_LABEL = { high: 'high layoff risk', medium: 'some layoff history', low: 'low layoff risk', unknown: 'layoff risk unknown' };
+  function riskTag(risk, note) {
+    if (!risk || risk === 'low') return '';
+    const cls = risk === 'high' ? 'warn' : '';
+    return `<span class="tag ${cls}" title="${esc(note || '')}">📉 ${esc(RISK_LABEL[risk] || risk)}</span>`;
+  }
+  function riskFor(name) {
+    const c = (state.companies.companies || []).find((x) => x.name === name);
+    return c ? [c.layoff_risk, c.layoff_note] : [];
   }
 
   function filteredJobs() {
@@ -50,8 +61,10 @@
     const company = $('company').value;
     const minpay = Number($('minpay').value);
     const hideops = $('hideops').checked;
+    const hiderisk = $('hiderisk').checked;
     const out = state.jobs.filter((j) => {
       if (hideops && j.ops_flag) return false;
+      if (hiderisk && (j.layoff_risk || riskFor(j.company)[0]) === 'high') return false;
       if (lane && !(j.lanes || []).includes(lane)) return false;
       if (company && j.company !== company) return false;
       if (minpay && (j.comp_max || 0) < minpay) return false;
@@ -84,6 +97,7 @@
             ${isNew ? '<span class="tag good">new</span>' : ''}
             ${(j.lanes || []).map((l) => `<span class="tag">${esc(l)}</span>`).join('')}
             ${opsTag(j.ops_flag, j.ops_terms && j.ops_terms.length ? `mentions ${j.ops_terms.join(', ')}` : '')}
+            ${riskTag(...riskFor(j.company))}
           </div>
         </li>`;
     }).join('') : '<li class="empty">No roles match these filters yet.</li>';
@@ -91,8 +105,10 @@
 
   function renderCompanies() {
     const tier = $('tier').value;
+    const risk = $('risk').value;
     const list = (state.companies.companies || [])
       .filter((c) => !tier || c.tier === tier)
+      .filter((c) => !risk || (c.layoff_risk || 'unknown') === risk)
       .sort((a, b) => (a.tier || 'Z').localeCompare(b.tier || 'Z') || a.name.localeCompare(b.name));
     const counts = {};
     state.jobs.forEach((j) => { counts[j.company] = (counts[j.company] || 0) + 1; });
@@ -105,6 +121,7 @@
           <div class="tags">
             <span class="tag ${c.tier === 'A' ? 'good' : ''}">Tier ${esc(c.tier || '?')}</span>
             ${c.ai_native ? '<span class="tag">AI-native</span>' : ''}
+            ${riskTag(c.layoff_risk, c.layoff_note) || (c.layoff_risk === 'low' ? `<span class="tag good" title="${esc(c.layoff_note || '')}">low layoff risk</span>` : '')}
             ${c.added_by && c.added_by !== 'seed' ? `<span class="tag good">added ${esc(c.added)}</span>` : ''}
           </div>
           <p class="why">${esc(c.why)}</p>
@@ -132,6 +149,8 @@
 
   ['q', 'lane', 'company', 'minpay', 'sort', 'hideops'].forEach((id) => $(id).addEventListener('input', renderMatches));
   $('tier').addEventListener('input', renderCompanies);
+  $('risk').addEventListener('input', renderCompanies);
+  $('hiderisk').addEventListener('input', renderMatches);
 
   Promise.all([get('jobs.json', []), get('picks.json', { picks: [] }), get('companies.json', { companies: [] })]).then(([jobs, picks, companies]) => {
     state.jobs = Array.isArray(jobs) ? jobs : [];

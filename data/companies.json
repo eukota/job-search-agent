@@ -7,10 +7,13 @@
     "tier": "A",
     "ai_native": false,
     "remote_policy": "Remote-first; postings say 'Remote - USA'",
-    "pay_signal": "Staff SWE, Core AI Infrastructure: $218k\u2013$256.5k base + equity/bonus",
+    "pay_signal": "Staff SWE, Core AI Infrastructure: $218k–$256.5k base + equity/bonus",
     "why": "Core AI Infra, platform automation, FDE in Office of CTO",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "high",
+    "layoff_note": "Cut ~18% in 2022 and ~20% in 2023; cyclical with crypto",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Docker",
@@ -20,10 +23,13 @@
     "tier": "A",
     "ai_native": true,
     "remote_policy": "Remote-first; US remote, some coast preferences",
-    "pay_signal": "Principal SWE, AI Tools & Security: $198k\u2013$319k; Staff Backend $170k\u2013$276k",
+    "pay_signal": "Principal SWE, AI Tools & Security: $198k–$319k; Staff Backend $170k–$276k",
     "why": "Agentic platform, AI gateway, MCP tooling, sandboxes",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "medium",
+    "layoff_note": "Restructured in 2023; smaller cuts since",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "GitLab",
@@ -33,10 +39,13 @@
     "tier": "A",
     "ai_native": true,
     "remote_policy": "All-remote",
-    "pay_signal": "Principal Engineer, Duo Agent Platform: $250k\u2013$325k base",
+    "pay_signal": "Principal Engineer, Duo Agent Platform: $250k–$325k base",
     "why": "Duo Agent Platform and dev tooling",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "medium",
+    "layoff_note": "Cut ~7% in 2023 and again in 2024",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Reddit",
@@ -46,10 +55,13 @@
     "tier": "A",
     "ai_native": false,
     "remote_policy": "Remote-friendly; many eng roles 'Remote - United States'",
-    "pay_signal": "Principal SWE, Infrastructure: $287k\u2013$401k base",
+    "pay_signal": "Principal SWE, Infrastructure: $287k–$401k base",
     "why": "Core Platforms & Productivity org; AI enablement roles",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "low",
+    "layoff_note": "One ~5% cut in 2023; growing since",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Dropbox",
@@ -59,10 +71,13 @@
     "tier": "A",
     "ai_native": false,
     "remote_policy": "Virtual First; 'Remote - US: All locations'",
-    "pay_signal": "Principal SWE: $228k\u2013$385k base by zone",
+    "pay_signal": "Principal SWE: $228k–$385k base by zone",
     "why": "Staff/Principal platform; Dash AI product",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "high",
+    "layoff_note": "Cut ~16% in 2023 and ~20% in 2024",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Pinterest",
@@ -72,10 +87,13 @@
     "tier": "A",
     "ai_native": false,
     "remote_policy": "PinFlex remote; some roles need quarterly SF visits",
-    "pay_signal": "Principal Engineer, AI Platform: $243k\u2013$500k base",
+    "pay_signal": "Principal Engineer, AI Platform: $243k–$500k base",
     "why": "AI Platform principal roles",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "high",
+    "layoff_note": "Cut in 2023 and ~15% in early 2026, framed as an AI shift",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Airbnb",
@@ -85,10 +103,13 @@
     "tier": "A",
     "ai_native": false,
     "remote_policy": "Live and Work Anywhere (US)",
-    "pay_signal": "Principal MLE: $292k\u2013$365k base + equity",
+    "pay_signal": "Principal MLE: $292k–$365k base + equity",
     "why": "Few openings, top pay; watch AI platform / dev infra",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "medium",
+    "layoff_note": "Cut 25% in 2020; stable since",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Instacart",
@@ -98,10 +119,13 @@
     "tier": "A",
     "ai_native": false,
     "remote_policy": "Flex-first; 'United States - Remote'",
-    "pay_signal": "Staff SWE: $221k\u2013$280k base",
+    "pay_signal": "Staff SWE: $221k–$280k base",
     "why": "Staff platform; occasional AI/dev-productivity roles",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "medium",
+    "layoff_note": "Cuts in 2022-2023",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Temporal",
@@ -111,10 +135,13 @@
     "tier": "A",
     "ai_native": true,
     "remote_policy": "Remote-first within the US",
-    "pay_signal": "Staff SWE: $212k\u2013$280k base",
+    "pay_signal": "Staff SWE: $212k–$280k base",
     "why": "Durable execution for agents; 'AI Foundations' team",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "medium",
+    "layoff_note": "Cut staff in 2023; little public data",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Linear",
@@ -124,10 +151,13 @@
     "tier": "A",
     "ai_native": true,
     "remote_policy": "Remote (North America / Europe)",
-    "pay_signal": "Senior/Staff Product Engineer: $240k\u2013$320k base",
+    "pay_signal": "Senior/Staff Product Engineer: $240k–$320k base",
     "why": "AI-native dev tool; product-leaning roles",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "low",
+    "layoff_note": "Small, profitable, no known layoffs",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Mercury",
@@ -137,10 +167,13 @@
     "tier": "A",
     "ai_native": false,
     "remote_policy": "Remote US/Canada or SF/NY/Portland",
-    "pay_signal": "Staff SWE: $201k\u2013$299k base",
+    "pay_signal": "Staff SWE: $201k–$299k base",
     "why": "Dev-experience team; fintech",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "unknown",
+    "layoff_note": "No reliable public layoff history",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Vanta",
@@ -150,10 +183,13 @@
     "tier": "A",
     "ai_native": false,
     "remote_policy": "Remote US/Canada listings",
-    "pay_signal": "Senior SWE: $224k\u2013$263k base",
+    "pay_signal": "Senior SWE: $224k–$263k base",
     "why": "Platform/frameworks, AI roles",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "unknown",
+    "layoff_note": "No reliable public layoff history",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Stripe",
@@ -166,7 +202,10 @@
     "pay_signal": "No range seen; reputed top-of-market",
     "why": "Strong infra and dev-productivity orgs",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "high",
+    "layoff_note": "Cut ~14% in 2022 and ~300 roles in 2025",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Block",
@@ -179,7 +218,10 @@
     "pay_signal": "Unknown",
     "why": "Builds goose (open-source agent) and AI dev tooling",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "high",
+    "layoff_note": "Repeated large cuts in 2024, 2025 and 2026",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Vercel",
@@ -192,7 +234,10 @@
     "pay_signal": "Unknown",
     "why": "Agentic Infrastructure, AI Gateway",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "low",
+    "layoff_note": "Minor 2023 trims only",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Sourcegraph / Amp",
@@ -205,7 +250,10 @@
     "pay_signal": "Unknown",
     "why": "Amp coding agent; ML & agentic systems roles",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "medium",
+    "layoff_note": "Cut staff in 2023",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Tailscale",
@@ -215,10 +263,13 @@
     "tier": "B",
     "ai_native": false,
     "remote_policy": "Remote-first",
-    "pay_signal": "SWE, AI Enablement: $163k\u2013$226k",
+    "pay_signal": "SWE, AI Enablement: $163k–$226k",
     "why": "Hires AI Enablement (near-exact lane); pay under bar",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "low",
+    "layoff_note": "No known layoffs",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Render",
@@ -228,10 +279,13 @@
     "tier": "B",
     "ai_native": false,
     "remote_policy": "Remote: United States",
-    "pay_signal": "SWE (all levels): $170k\u2013$295k",
+    "pay_signal": "SWE (all levels): $170k–$295k",
     "why": "Platform/infra",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "unknown",
+    "layoff_note": "No reliable public layoff history",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "LangChain",
@@ -241,10 +295,13 @@
     "tier": "B",
     "ai_native": true,
     "remote_policy": "Mostly SF/NY/Boston; a few 'Remote - US'",
-    "pay_signal": "Senior FE (Remote US): $180k\u2013$240k",
+    "pay_signal": "Senior FE (Remote US): $180k–$240k",
     "why": "Agent infra; deployed-engineer roles",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "low",
+    "layoff_note": "Young and well funded; no known layoffs",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Zapier",
@@ -254,10 +311,13 @@
     "tier": "B",
     "ai_native": true,
     "remote_policy": "All-remote",
-    "pay_signal": "Senior Eng: $174k\u2013$261k",
+    "pay_signal": "Senior Eng: $174k–$261k",
     "why": "AI automation and agents product",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "low",
+    "layoff_note": "No major layoffs known",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Supabase",
@@ -270,7 +330,10 @@
     "pay_signal": "Unknown",
     "why": "AI Platform Engineer (internal AI)",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "low",
+    "layoff_note": "No known layoffs",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "PostHog",
@@ -283,7 +346,10 @@
     "pay_signal": "Unknown (comp calculator)",
     "why": "Dev tool with an AI team",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "low",
+    "layoff_note": "No known layoffs; frugal",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Hightouch",
@@ -296,7 +362,10 @@
     "pay_signal": "Unknown",
     "why": "Has posted Staff Engineer, AI Productivity Digests show the Staff Engineer, AI Productivity role on Greenhouse, but the public Greenhouse API returns 404 for token \"hightouch\", so watch manually.",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "medium",
+    "layoff_note": "Cut staff in 2023",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Glean",
@@ -306,10 +375,13 @@
     "tier": "B",
     "ai_native": true,
     "remote_policy": "Mostly hybrid; FDE 'Remote in the US' with travel",
-    "pay_signal": "Founding FDE: $160k\u2013$270k",
+    "pay_signal": "Founding FDE: $160k–$270k",
     "why": "Enterprise agents, forward-deployed",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "low",
+    "layoff_note": "Growing; no known layoffs",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Baseten",
@@ -319,10 +391,13 @@
     "tier": "B",
     "ai_native": true,
     "remote_policy": "Hybrid SF; some roles allow US remote",
-    "pay_signal": "$165k\u2013$330k",
+    "pay_signal": "$165k–$330k",
     "why": "AI inference infra; FDE",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "low",
+    "layoff_note": "Growing; no known layoffs",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Anthropic",
@@ -332,10 +407,13 @@
     "tier": "B",
     "ai_native": true,
     "remote_policy": "Hybrid (25%+ in office); watching for remote exceptions",
-    "pay_signal": "Staff SWE, Claude Code: $320k\u2013$625k base",
+    "pay_signal": "Staff SWE, Claude Code: $320k–$625k base",
     "why": "Exact lane; usually fails remote",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "low",
+    "layoff_note": "Growing; no known layoffs",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "OpenAI",
@@ -345,10 +423,13 @@
     "tier": "B",
     "ai_native": true,
     "remote_policy": "Onsite/hybrid SF; watching for remote exceptions",
-    "pay_signal": "SWE, Data Infra: $266k\u2013$445k base",
+    "pay_signal": "SWE, Data Infra: $266k–$445k base",
     "why": "Dev productivity, cloud agents; usually fails remote",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "low",
+    "layoff_note": "Growing; no known layoffs",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Sentry",
@@ -358,10 +439,13 @@
     "tier": "B",
     "ai_native": true,
     "remote_policy": "Hybrid SF/Toronto",
-    "pay_signal": "Staff SWE, AI Platform: $240k\u2013$400k",
+    "pay_signal": "Staff SWE, AI Platform: $240k–$400k",
     "why": "AI Platform; usually fails remote",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "medium",
+    "layoff_note": "Cut ~8% in 2023 and again in 2024",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "ShiftKey",
@@ -374,7 +458,10 @@
     "pay_signal": "Unknown",
     "why": "Staff AI Engineer, AI Infrastructure & Agentic Platform",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "unknown",
+    "layoff_note": "No reliable public layoff history",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Dave",
@@ -387,7 +474,10 @@
     "pay_signal": "Unknown",
     "why": "Staff AI Acceleration Engineer (internal agent factory)",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "medium",
+    "layoff_note": "Cut ~15% in 2022",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "brightwheel",
@@ -400,7 +490,10 @@
     "pay_signal": "Unknown",
     "why": "Principal AI Software Engineer, Platform",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "medium",
+    "layoff_note": "Cut staff in 2023",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Curai Health",
@@ -410,10 +503,13 @@
     "tier": "B",
     "ai_native": true,
     "remote_policy": "100% remote US",
-    "pay_signal": "Senior SWE, Agentic AI: $175k\u2013$210k",
+    "pay_signal": "Senior SWE, Agentic AI: $175k–$210k",
     "why": "Applied agentic AI",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "unknown",
+    "layoff_note": "No reliable public layoff history",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "GitHub",
@@ -423,10 +519,13 @@
     "tier": "A",
     "ai_native": true,
     "remote_policy": "Remote US for many roles",
-    "pay_signal": "Staff SWE, Copilot Agents: $140k\u2013$372k base",
+    "pay_signal": "Staff SWE, Copilot Agents: $140k–$372k base",
     "why": "Copilot agents context layer; board not scrapable, Claude run watches it",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "high",
+    "layoff_note": "Part of Microsoft: large cuts in 2023 and 2025",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Hugging Face",
@@ -439,7 +538,10 @@
     "pay_signal": "Unknown",
     "why": "Uses Workable (not scrapable); Claude run watches it",
     "added": "2026-11-21",
-    "added_by": "seed"
+    "added_by": "seed",
+    "layoff_risk": "low",
+    "layoff_note": "No major layoffs known",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "TRM Labs",
@@ -452,7 +554,10 @@
     "pay_signal": "Staff Agent Engineer listed; pay not listed",
     "why": "Seen in several daily digests (Staff Agent Engineer, US Remote). Token verified: 116 postings.",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "low",
+    "layoff_note": "No known layoffs",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Grafana Labs",
@@ -465,7 +570,10 @@
     "pay_signal": "$154k-$185k + stock for Staff AI Engineer",
     "why": "Staff AI Engineer (multi-agent, MCP, evals) seen in digests. Token verified: 139 postings.",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "low",
+    "layoff_note": "No major layoffs known",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Talkiatry",
@@ -478,7 +586,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 11 daily-digest mentions (Oct 18-Nov 22). Token verified against the public ashby API (188 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "low",
+    "layoff_note": "No known layoffs",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "BetterHelp",
@@ -491,7 +602,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 7 daily-digest mentions (Oct 18-Nov 22). Token verified against the public greenhouse API (101 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "high",
+    "layoff_note": "Parent Teladoc has cut staff repeatedly since 2023",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Cresta",
@@ -504,7 +618,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 6 daily-digest mentions (Oct 18-Nov 22). Token verified against the public greenhouse API (84 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "medium",
+    "layoff_note": "Cut staff in 2023 and 2024",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Jobber",
@@ -517,7 +634,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 3 daily-digest mentions (Oct 18-Nov 22). Token verified against the public ashby API (35 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "medium",
+    "layoff_note": "Cut staff in 2023",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Mattermost",
@@ -530,7 +650,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 3 daily-digest mentions (Oct 18-Nov 22). Token verified against the public greenhouse API (10 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "medium",
+    "layoff_note": "Cuts in 2023 and 2024",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "GC AI",
@@ -543,7 +666,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 2 daily-digest mentions (Oct 18-Nov 22). Token verified against the public ashby API (29 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "low",
+    "layoff_note": "Young; no known layoffs",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Mastra",
@@ -556,7 +682,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 2 daily-digest mentions (Oct 18-Nov 22). Token verified against the public ashby API (2 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "low",
+    "layoff_note": "Young; no known layoffs",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Rula",
@@ -569,7 +698,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 2 daily-digest mentions (Oct 18-Nov 22). Token verified against the public ashby API (32 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "low",
+    "layoff_note": "No known layoffs",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Smartsheet",
@@ -582,7 +714,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 2 daily-digest mentions (Oct 18-Nov 22). Token verified against the public greenhouse API (73 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "high",
+    "layoff_note": "Cuts in 2023 and 2025; taken private by Blackstone",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Zocdoc",
@@ -595,7 +730,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 2 daily-digest mentions (Oct 18-Nov 22). Token verified against the public greenhouse API (66 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "medium",
+    "layoff_note": "Cut ~8% in 2023",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Coder",
@@ -608,7 +746,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 2 daily-digest mentions (Oct 18-Nov 22). Token verified against the public ashby API (28 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "medium",
+    "layoff_note": "Cut staff in 2023",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "LiveKit",
@@ -621,7 +762,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 2 daily-digest mentions (Oct 18-Nov 22). Token verified against the public ashby API (30 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "low",
+    "layoff_note": "Young; no known layoffs",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Synthetic",
@@ -634,7 +778,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 2 daily-digest mentions (Oct 18-Nov 22). Token verified against the public ashby API (7 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "unknown",
+    "layoff_note": "No reliable public layoff history",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Atomic",
@@ -647,7 +794,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 1 daily-digest mentions (Oct 18-Nov 22). Token verified against the public ashby API (5 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "unknown",
+    "layoff_note": "No reliable public layoff history",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Basis",
@@ -660,7 +810,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 1 daily-digest mentions (Oct 18-Nov 22). Token verified against the public lever API (7 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "low",
+    "layoff_note": "Young; no known layoffs",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Cohere",
@@ -673,7 +826,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 1 daily-digest mentions (Oct 18-Nov 22). Token verified against the public ashby API (124 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "low",
+    "layoff_note": "No major layoffs known",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "CookUnity",
@@ -686,7 +842,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 1 daily-digest mentions (Oct 18-Nov 22). Token verified against the public greenhouse API (137 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "unknown",
+    "layoff_note": "No reliable public layoff history",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Federato",
@@ -699,7 +858,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 1 daily-digest mentions (Oct 18-Nov 22). Token verified against the public greenhouse API (10 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "unknown",
+    "layoff_note": "No reliable public layoff history",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Moxie",
@@ -712,7 +874,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 1 daily-digest mentions (Oct 18-Nov 22). Token verified against the public ashby API (5 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "unknown",
+    "layoff_note": "No reliable public layoff history",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Replit",
@@ -725,7 +890,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 1 daily-digest mentions (Oct 18-Nov 22). Token verified against the public ashby API (38 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "medium",
+    "layoff_note": "Cut ~20% in 2024",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Scale AI",
@@ -738,7 +906,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 1 daily-digest mentions (Oct 18-Nov 22). Token verified against the public greenhouse API (162 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "high",
+    "layoff_note": "Cut in 2024 and ~14% in 2025",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Sonatype",
@@ -751,7 +922,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 1 daily-digest mentions (Oct 18-Nov 22). Token verified against the public lever API (13 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "medium",
+    "layoff_note": "Cut staff in 2023",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Steer",
@@ -764,7 +938,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 1 daily-digest mentions (Oct 18-Nov 22). Token verified against the public greenhouse API (4 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "unknown",
+    "layoff_note": "No reliable public layoff history",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Tern",
@@ -777,7 +954,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 1 daily-digest mentions (Oct 18-Nov 22). Token verified against the public ashby API (6 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "unknown",
+    "layoff_note": "No reliable public layoff history",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Upwork",
@@ -790,7 +970,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 1 daily-digest mentions (Oct 18-Nov 22). Token verified against the public greenhouse API (4 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "high",
+    "layoff_note": "Cut in 2023 and ~15% in 2024",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Waabi",
@@ -803,7 +986,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 1 daily-digest mentions (Oct 18-Nov 22). Token verified against the public lever API (84 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "unknown",
+    "layoff_note": "No reliable public layoff history",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Wrapbook",
@@ -816,7 +1002,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 1 daily-digest mentions (Oct 18-Nov 22). Token verified against the public ashby API (13 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "unknown",
+    "layoff_note": "No reliable public layoff history",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "YipitData",
@@ -829,7 +1018,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 1 daily-digest mentions (Oct 18-Nov 22). Token verified against the public greenhouse API (42 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "low",
+    "layoff_note": "No known layoffs",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "ZenBusiness",
@@ -842,7 +1034,10 @@
     "pay_signal": "See daily digest history",
     "why": "Appeared in 1 daily-digest mentions (Oct 18-Nov 22). Token verified against the public greenhouse API (2 postings).",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "medium",
+    "layoff_note": "Cut staff in 2023",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Capital One",
@@ -855,7 +1050,10 @@
     "pay_signal": "See daily digest history",
     "why": "Senior Staff AI Engineer, Agentic AI Platform seen in 4 daily-digest mentions. Workday API verified (1,098 postings match 'AI').",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "low",
+    "layoff_note": "Rare, small cuts",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Amgen",
@@ -868,7 +1066,10 @@
     "pay_signal": "See daily digest history",
     "why": "Senior Forward Deployed Engineer, AI Studio seen in 6 daily-digest mentions. Workday API verified. Duties include SLOs and runbooks.",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "low",
+    "layoff_note": "Occasional site restructurings only",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "The Home Depot",
@@ -881,7 +1082,10 @@
     "pay_signal": "See daily digest history",
     "why": "Senior AI Engineer, Forward Deployed, Agent Platform seen in 6 daily-digest mentions ($100k-$180k, below target). Workday API verified.",
     "added": "2026-11-22",
-    "added_by": "claude-session"
+    "added_by": "claude-session",
+    "layoff_risk": "low",
+    "layoff_note": "Rare, small corporate trims",
+    "layoff_checked": "2026-11-30"
   },
   {
     "name": "Netflix",
@@ -895,6 +1099,9 @@
     "why": "Software Engineer 5, Agent Platform seen in 5 daily-digest mentions. Eightfold API verified (public, rate-limited: returned 429 after many rapid calls).",
     "added": "2026-11-22",
     "added_by": "claude-session",
-    "domain": "netflix.com"
+    "domain": "netflix.com",
+    "layoff_risk": "low",
+    "layoff_note": "Rare; one ~450-person cut in 2022",
+    "layoff_checked": "2026-11-30"
   }
 ]
